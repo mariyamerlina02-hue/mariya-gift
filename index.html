@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday! 🍑</title>
+    <meta name="description" content="A premium peach-themed digital birthday celebration card.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Decor -->
+    <div class="bokeh"></div>
+    <div class="bokeh"></div>
+
+    <div class="container">
+        <div class="card" id="main-card">
+            <div class="photo-frame">
+                <img src="child_photo.jpg" alt="Birthday Boy">
+            </div>
+
+            <h1>🎉 Happy Birthday 🎉</h1>
+            
+            <div class="cake-container" id="cake-btn" title="Click to Celebrate!">
+                <!-- Candle -->
+                <div class="candle" style="bottom: 160px; z-index: 10;">
+                    <div class="flame"></div>
+                </div>
+                <!-- Tier Top -->
+                <div class="cake-tier tier-top">
+                    <div class="drip-layer">
+                        <div class="drip"></div><div class="drip"></div><div class="drip"></div>
+                    </div>
+                </div>
+                <!-- Tier Middle -->
+                <div class="cake-tier tier-middle">
+                    <div class="drip-layer">
+                        <div class="drip"></div><div class="drip"></div><div class="drip"></div><div class="drip"></div>
+                    </div>
+                </div>
+                <!-- Tier Bottom -->
+                <div class="cake-tier tier-bottom">
+                    <div class="drip-layer">
+                        <div class="drip"></div><div class="drip"></div><div class="drip"></div><div class="drip"></div><div class="drip"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slideshow-container" id="slideshow">
+                <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1530103862676-fa8c9d34bb34?auto=format&fit=crop&q=80&w=800')"></div>
+                <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&q=80&w=800')"></div>
+                <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1464349153735-7db50ed83c84?auto=format&fit=crop&q=80&w=800')"></div>
+            </div>
+
+            <p class="p-message">💖 Always Keep Happy! 💖</p>
+
+            <div class="controls">
+                <button class="btn" id="celebrate-btn">
+                    <span>✨ Celebrate!</span>
+                </button>
+                <button class="btn" id="blow-btn" style="background: linear-gradient(135deg, #ff9f43, #ee5253);">
+                    <span>🌬️ Blow Candle</span>
+                </button>
+                <button class="btn btn-secondary" id="letter-btn">
+                    <span>✉️ Love Letter</span>
+                </button>
+                <button class="btn btn-secondary" id="music-btn">
+                    <span id="music-icon">🎵</span>
+                    <span id="music-text">Play Music</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Background Elements -->
+    <div class="floating-icons" id="floating-icons"></div>
+    <div class="balloon-layer" id="balloon-layer"></div>
+    
+    <!-- Love Letter Modal -->
+    <div class="modal-overlay" id="letter-modal">
+        <div class="letter-card">
+            <span class="close-letter" id="close-letter">×</span>
+            <p id="letter-content">
+                "If I could give you one thing in life, I would give you the ability to see yourself through my eyes, only then would you realize how special you are."
+            </p>
+            <p style="text-align: right; margin-top: 2rem;">With all my love, ❤️</p>
+        </div>
+    </div>
+    
+    <!-- Celebration Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Audio Element -->
+    <audio id="birthday-audio" loop>
+        <source src="https://cdn.pixabay.com/audio/2022/03/10/audio_5b306fc6e2.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="app.js"></script>
+</body>
+</html>
